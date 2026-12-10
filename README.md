@@ -1,8 +1,9 @@
-# Cristal Beauty Clear - Backend .NET
+<div align="center">
+  <h1> Cristal Beauty Clear - Backend .NET </h1>
 
-A lightweight, scalable RESTful backend API for the **Cristal Beauty Clear** e-commerce platform, built with **.NET 10 (ASP.NET Core)** and **MongoDB**.
+<p>A lightweight, scalable RESTful backend API for the Cristal Beauty Clear e-commerce platform, built with .NET 10 (ASP.NET Core) and MongoDB.</p>
 
----
+</div>
 
 ## 🚀 Tech Stack
 
